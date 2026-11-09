@@ -1,8 +1,11 @@
 # 🪔 Diwali Party Game Hub
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Play%20Now-FF6700?style=flat&logo=github)](https://karthick12195.github.io/diwali-quiz/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg)](LICENSE)
 [![Built with HTML5 & Tailwind CSS](https://img.shields.io/badge/Built%20with-HTML5%20%26%20Tailwind%20CSS-EA580C)](https://tailwindcss.com/)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-008272)](#quick-start)
+
+👉 **Play Live:** **[https://karthick12195.github.io/diwali-quiz/](https://karthick12195.github.io/diwali-quiz/)**
 
 An interactive, projector-friendly two-team game show web app designed for hosting Diwali parties and festive game nights. Features a warm **Marigold & Saffron** aesthetic, independent per-game scoreboards, a built-in **30-second Sparkler Timer**, and full keyboard shortcut support for the host.
 
@@ -59,7 +62,11 @@ A *Price Is Right*–style showdown featuring 15 recognizable items across India
 
 ## 🚀 Quick Start
 
-### Option 1: Open Directly in Browser
+### Option 1: Play Online (GitHub Pages)
+Open the hosted game directly in your browser:
+- **[https://karthick12195.github.io/diwali-quiz/](https://karthick12195.github.io/diwali-quiz/)**
+
+### Option 2: Open Directly in Browser (Offline / Local)
 No Node.js or build tools required. Clone the repository and open `index.html`:
 
 ```bash
@@ -68,17 +75,11 @@ cd diwali-quiz
 open index.html
 ```
 
-### Option 2: Run with a Local Static Server
+### Option 3: Run with a Local Static Server
 ```bash
 python3 -m http.server 8080
 # Visit http://localhost:8080
 ```
-
-### Option 3: Publish with GitHub Pages
-1. Push this repository to GitHub.
-2. Go to **Settings → Pages** in your GitHub repository.
-3. Under **Build and deployment**, select **GitHub Actions** (uses the included `.github/workflows/deploy.yml`) or **Deploy from a branch** (`main` / `/ (root)`).
-4. Your game hub will be live at `https://<your-username>.github.io/diwali-quiz/`.
 
 ---
 
