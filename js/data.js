@@ -59,12 +59,12 @@ const CATEGORIES = {
   LUCKY: {
     id: 'LUCKY',
     name: "I'm Feeling Lucky",
-    subtitle: '6 Wildcard Gems — Telugu, Malayalam, Kannada & Animated Favorites',
+    subtitle: '6 Wildcard Gems — Telugu, Malayalam & Animated Favorites',
     icon: '🎲',
     questions: [
       { id: 'LK-01', num: 1, emojis: '👑 ⚔️ 🌊 👶 🛡️', answer: 'Baahubali: The Beginning (2015)', clue: 'Shiva climbs a giant waterfall and discovers the kingdom of Mahishmati.' },
       { id: 'LK-02', num: 2, emojis: '🔥 🌊 🤝 🐅 🏹', answer: 'RRR (2022)', clue: 'Fire and Water unite — Bheem and Ram battle the British Empire.' },
-      { id: 'LK-03', num: 3, emojis: '🌳 🐗 🔥 🥁 🎭', answer: 'Kantara (2022)', clue: 'A fiery village hero defends sacred forest land amid the ancient Bhoota Kola tradition.' },
+      { id: 'LK-03', num: 3, emojis: '🦋 🏫 🎓 🍰 ❤️', answer: 'Premam (2015)', clue: 'George experiences three stages of love across school, college (Malar), and a bakery (Celine).' },
       { id: 'LK-04', num: 4, emojis: '🚗 🔦 🌧️ 🚓 📺', answer: 'Drishyam (2013)', clue: 'Georgekutty constructs an airtight alibi on October 2nd and 3rd.' },
       { id: 'LK-05', num: 5, emojis: '🦸‍♂️ 🦸‍♀️ 🏃‍♂️ 👶 🤖', answer: 'The Incredibles (2004)', clue: 'A retired superhero family comes out of hiding to stop Syndrome’s Omnidroid.' },
       { id: 'LK-06', num: 6, emojis: '😄 😢 😡 🤢 😱', answer: 'Inside Out (2015)', clue: 'Joy, Sadness, Anger, Disgust, and Fear inside 11-year-old Riley’s mind.' }

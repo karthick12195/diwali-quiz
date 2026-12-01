@@ -18,7 +18,7 @@ Teams take turns picking movie reels across **4 categories** and decoding iconic
 - **🗽 Hollywood Blockbusters** (10 reels) — *Titanic, Jurassic Park, The Lion King, The Matrix, Inception, Interstellar, and more*
 - **🥁 Kollywood Hits (Tamil)** (9 reels) — *Enthiran, Vaaranam Aayiram, Anniyan, Indian, Sivaji: The Boss, Ghajini, Kaithi, Chandramukhi, and more*
 - **💃 Bollywood Classics (Hindi)** (11 reels) — *3 Idiots, DDLJ, Dangal, Lagaan, Chak De! India, ZNMD, Sholay, PK, Andhadhun, and more*
-- **🎲 I'm Feeling Lucky** (6 wildcard gems) — *Baahubali, RRR, Kantara, Drishyam, The Incredibles, Inside Out*
+- **🎲 I'm Feeling Lucky** (6 wildcard gems) — *Baahubali, RRR, Premam, Drishyam, The Incredibles, Inside Out*
 
 **Rules & Scoring:**
 - **+10 points** for a correct guess by the active team (or **Steal +10** if passed to the opposing team).
