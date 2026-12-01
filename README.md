@@ -13,12 +13,12 @@ An interactive, projector-friendly two-team game show web app designed for hosti
 
 ## 🎮 Game Modes
 
-### 1. 🎬 Emoji Cinema Quiz (35 Movies)
+### 1. 🎬 Emoji Cinema Quiz (36 Movies)
 Teams take turns picking movie reels across **4 categories** and decoding iconic films from a sequence of **5 emojis**:
 - **🗽 Hollywood Blockbusters** (10 reels) — *Titanic, Jurassic Park, The Lion King, The Matrix, Inception, Interstellar, and more*
-- **🥁 Kollywood Hits (Tamil)** (9 reels) — *Enthiran, Vaaranam Aayiram, Anniyan, Indian, Sivaji: The Boss, Ghajini, Kaithi, and more*
-- **💃 Bollywood Classics (Hindi)** (10 reels) — *3 Idiots, DDLJ, Dangal, Lagaan, Chak De! India, ZNMD, Sholay, PK, and more*
-- **🎲 I'm Feeling Lucky** (6 wildcard gems) — *Baahubali, RRR, Manichitrathazhu / Chandramukhi, Drishyam, Up, Inside Out*
+- **🥁 Kollywood Hits (Tamil)** (9 reels) — *Enthiran, Vaaranam Aayiram, Anniyan, Indian, Sivaji: The Boss, Ghajini, Kaithi, Chandramukhi, and more*
+- **💃 Bollywood Classics (Hindi)** (11 reels) — *3 Idiots, DDLJ, Dangal, Lagaan, Chak De! India, ZNMD, Sholay, PK, Andhadhun, and more*
+- **🎲 I'm Feeling Lucky** (6 wildcard gems) — *Baahubali, RRR, Kantara, Drishyam, The Incredibles, Inside Out*
 
 **Rules & Scoring:**
 - **+10 points** for a correct guess by the active team (or **Steal +10** if passed to the opposing team).
@@ -125,7 +125,7 @@ diwali-quiz/
 ├── css/
 │   └── styles.css           # Marigold & Saffron theme styles and animations
 ├── js/
-│   ├── data.js              # Movie categories (35) & price items (15) datasets
+│   ├── data.js              # Movie categories (36) & price items (15) datasets
 │   └── app.js               # Scoreboard, game state, timer & keyboard controller
 ├── .gitignore
 ├── .nojekyll

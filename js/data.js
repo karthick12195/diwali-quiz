@@ -1,5 +1,5 @@
 // =========================================================================
-// 1. EMOJI CINEMA QUIZ DATASET (35 MOVIES ACROSS 4 CATEGORIES)
+// 1. EMOJI CINEMA QUIZ DATASET (36 MOVIES ACROSS 4 CATEGORIES)
 // =========================================================================
 const CATEGORIES = {
   HOLLYWOOD: {
@@ -34,13 +34,13 @@ const CATEGORIES = {
       { id: 'KW-06', num: 6, emojis: '🕶️ 🪙 💰 🦁 👨‍🦲', answer: 'Sivaji: The Boss (2007)', clue: 'Flipping a one-rupee coin, turning black money into free education, Motta Boss.' },
       { id: 'KW-07', num: 7, emojis: '📸 🧠 📝 🍉 📱', answer: 'Ghajini (2005)', clue: 'Sanjay Ramasamy suffers 15-minute short-term memory loss with Polaroid tattoos.' },
       { id: 'KW-08', num: 8, emojis: '🚚 ⛓️ 🍛 🧨 🦁', answer: 'Kaithi (2019)', clue: 'One night, a lorry full of cops, biryani, and a Gatling gun.' },
-      { id: 'KW-09', num: 9, emojis: '🎹 🕶️ 🐈 🩸 🐰', answer: 'Andhadhun / Blind Pianist Thriller', clue: 'A "blind" pianist witnesses a murder inside an apartment.' }
+      { id: 'KW-09', num: 9, emojis: '👻 💃 🏰 🗝️ 🔔', answer: 'Chandramukhi (2005)', clue: 'Ganga unlocks the forbidden room in the ancestral palace, awakening royal dancer Chandramukhi.' }
     ]
   },
   BOLLYWOOD: {
     id: 'BOLLYWOOD',
     name: 'Bollywood Classics (Hindi)',
-    subtitle: '10 Iconic Hindi Blockbusters — Romance, Friendship & Triumph',
+    subtitle: '11 Iconic Hindi Blockbusters — Romance, Friendship & Thrillers',
     icon: '💃',
     questions: [
       { id: 'BW-01', num: 1, emojis: '🎓 3️⃣ ✈️ 🔧 🍼', answer: '3 Idiots (2009)', clue: 'All Izz Well! Three engineering friends at Imperial College of Engineering.' },
@@ -52,20 +52,21 @@ const CATEGORIES = {
       { id: 'BW-07', num: 7, emojis: '🚂 🌴 🥻 ⚔️ ❤️', answer: 'Chennai Express (2013)', clue: 'Rahul boards a train to Rameshwaram and meets Meenamma.' },
       { id: 'BW-08', num: 8, emojis: '🏍️ 👬 🤠 🐎 🔥', answer: 'Sholay (1975)', clue: 'Jai, Veeru, Basanti, Thakur, and Gabbar Singh in Ramgarh.' },
       { id: 'BW-09', num: 9, emojis: '👽 📻 🛸 🙏 📿', answer: 'PK (2014)', clue: 'An alien lands on Earth, loses his remote control necklace, and questions "Wrong Number".' },
-      { id: 'BW-10', num: 10, emojis: '🏀 🧣 🔔 🍬 🎻', answer: 'Kuch Kuch Hota Hai (1998)', clue: 'Rahul, Anjali, Tina — basketball, summer camp, and 8 birthday letters.' }
+      { id: 'BW-10', num: 10, emojis: '🏀 🧣 🔔 🍬 🎻', answer: 'Kuch Kuch Hota Hai (1998)', clue: 'Rahul, Anjali, Tina — basketball, summer camp, and 8 birthday letters.' },
+      { id: 'BW-11', num: 11, emojis: '🎹 🕶️ 🐈 🩸 🐰', answer: 'Andhadhun (2018)', clue: 'A "blind" pianist accidentally witnesses a murder inside a former film star’s apartment.' }
     ]
   },
   LUCKY: {
     id: 'LUCKY',
     name: "I'm Feeling Lucky",
-    subtitle: '6 Wildcard Gems — Telugu, Malayalam & Animated Favorites',
+    subtitle: '6 Wildcard Gems — Telugu, Malayalam, Kannada & Animated Favorites',
     icon: '🎲',
     questions: [
       { id: 'LK-01', num: 1, emojis: '👑 ⚔️ 🌊 👶 🛡️', answer: 'Baahubali: The Beginning (2015)', clue: 'Shiva climbs a giant waterfall and discovers the kingdom of Mahishmati.' },
       { id: 'LK-02', num: 2, emojis: '🔥 🌊 🤝 🐅 🏹', answer: 'RRR (2022)', clue: 'Fire and Water unite — Bheem and Ram battle the British Empire.' },
-      { id: 'LK-03', num: 3, emojis: '👻 💃 🏰 🗝️ 🔔', answer: 'Manichitrathazhu / Chandramukhi', clue: 'Ganga/Nagavalli unlocks the forbidden southern room in the ancestral palace.' },
+      { id: 'LK-03', num: 3, emojis: '🌳 🐗 🔥 🥁 🎭', answer: 'Kantara (2022)', clue: 'A fiery village hero defends sacred forest land amid the ancient Bhoota Kola tradition.' },
       { id: 'LK-04', num: 4, emojis: '🚗 🔦 🌧️ 🚓 📺', answer: 'Drishyam (2013)', clue: 'Georgekutty constructs an airtight alibi on October 2nd and 3rd.' },
-      { id: 'LK-05', num: 5, emojis: '🎈 🏠 👴 👦 🐕', answer: 'Up (2009)', clue: 'Carl Fredricksen ties thousands of balloons to his house to fly to Paradise Falls.' },
+      { id: 'LK-05', num: 5, emojis: '🦸‍♂️ 🦸‍♀️ 🏃‍♂️ 👶 🤖', answer: 'The Incredibles (2004)', clue: 'A retired superhero family comes out of hiding to stop Syndrome’s Omnidroid.' },
       { id: 'LK-06', num: 6, emojis: '😄 😢 😡 🤢 😱', answer: 'Inside Out (2015)', clue: 'Joy, Sadness, Anger, Disgust, and Fear inside 11-year-old Riley’s mind.' }
     ]
   }
